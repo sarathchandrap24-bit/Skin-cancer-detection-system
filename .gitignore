@@ -1,0 +1,16 @@
+# data and trained weights are too large for git
+data/
+models/
+results/logs/
+
+# environment / caches
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# backups made by run.bat
+backups/
+
+.venv_torch/
+dataset_modified/

@@ -1,0 +1,27 @@
+
+==================================================
+HAM10000 EFFICIENTNETB0 RESULTS
+==================================================
+Model            : EfficientNetB0 + ImageNet (HAM10000-EfficientNetB0-7Class)
+Input            : 224 x 224 x 3
+Classes          : 7 (nv, mel, bkl, bcc, akiec, vasc, df)
+Train            : 7218 images (90% of original 80% train split, lesion-level)
+Validation       : 802 images (10% of training split, lesion-level)
+Test             : 1995 images (original 20% split, unseen until now)
+Stage 1          : Frozen backbone, head trained (7 epochs)
+Stage 2          : Fine-tuned block5a..top, BN frozen (15 epochs)
+Best checkpoint  : stage 2, epoch 9 (val macro F1 0.6579)
+Device           : CPU | batch size 32 | 63.1 min
+
+Test Loss          : 0.6613
+Test Accuracy      : 80.50%
+Balanced Accuracy  : 63.72%
+Macro Precision    : 68.95%
+Macro Recall       : 63.72%
+Macro F1           : 65.50%
+Weighted Precision : 80.83%
+Weighted Recall    : 80.50%
+Weighted F1        : 80.44%
+Macro ROC-AUC (OvR): 0.9425
+==================================================
+Outputs describe a "Predicted class", not a clinical diagnosis.
